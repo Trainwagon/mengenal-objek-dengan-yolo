@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# YOLOv8 Models (Large files)
+*.pt
+
+# VS Code
+.vscode/
+
+# Output files
+output_yolo.jpg
+*.log
